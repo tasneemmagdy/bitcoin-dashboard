@@ -1,0 +1,13 @@
+{
+  "SASJSONExport": "1.0 PRETTY",
+  "SASTableData+ACCURACY_SUMMARY": [
+    {
+      "_TYPE_": 0,
+      "_FREQ_": 4022,
+      "MAE": 572.649115541,
+      "MSE": 1245164.26105,
+      "MAPE": 3.15537692828,
+      "RMSE": 1115.86928493
+    }
+  ]
+}
